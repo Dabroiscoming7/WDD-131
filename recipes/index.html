@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find a delicious apple crisp recipe in the RecipeBook collection.">
+    <meta name="author" content="Porter Wells">
+    <title>RecipeBook | Apple Crisp</title>
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RecipeBook | Apple Crisp">
+    <meta property="og:description" content="Discover an easy, comforting apple crisp recipe from RecipeBook.">
+    <meta property="og:url" content="https://dabroiscoming7.github.io/WDD-131/recipes/">
+    <meta property="og:image" content="https://dabroiscoming7.github.io/WDD-131/recipes/images/social-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RecipeBook | Apple Crisp">
+    <meta name="twitter:description" content="Discover an easy, comforting apple crisp recipe from RecipeBook.">
+    <meta name="twitter:image" content="https://dabroiscoming7.github.io/WDD-131/recipes/images/social-preview.jpg">
+
+    <link rel="icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <link rel="stylesheet" href="recipes.css">
+</head>
+<body>
+    <div class="page">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="RecipeBook home">
+                <img src="images/recipe-book.png" alt="">
+                <span>RecipeBook</span>
+            </a>
+
+            <form class="search" role="search">
+                <label class="visually-hidden" for="recipe-search">Search recipes</label>
+                <input id="recipe-search" type="search" name="query" placeholder="Find a recipe">
+                <button type="submit" aria-label="Search">
+                    <img src="images/search.svg" alt="">
+                </button>
+            </form>
+        </header>
+
+        <main>
+            <article class="recipe-card">
+                <img class="recipe-image" src="images/apple-crisp.jpg" alt="Apple crisp served with a scoop of vanilla ice cream">
+                <div class="recipe-details">
+                    <span class="tag">dessert</span>
+                    <h1>Apple Crisp</h1>
+                    <span class="rating" role="img" aria-label="Rating: 4 out of 5 stars">
+                        <span aria-hidden="true" class="icon-star">⭐</span>
+                        <span aria-hidden="true" class="icon-star">⭐</span>
+                        <span aria-hidden="true" class="icon-star">⭐</span>
+                        <span aria-hidden="true" class="icon-star">⭐</span>
+                        <span aria-hidden="true" class="icon-star-empty">☆</span>
+                    </span>
+                    <p class="description">This apple crisp is a simple yet delicious fall dessert that's great served warm with vanilla ice cream.</p>
+                </div>
+            </article>
+        </main>
+
+        <footer class="site-footer">
+            <a class="attribution" href="https://www.flaticon.com/free-icons/recipe" title="recipe icons">Recipe icons created by Freepik - Flaticon</a>
+            <div class="social">
+                <!-- Social media icons provided under CC from https://www.iconfinder.com/AlfredoCreates -->
+                <a href="#"><img src="images/instagram_icon.svg" alt="instagram icon"></a>
+                <a href="#"><img src="images/youtube_icon.svg" alt="youtube icon"></a>
+                <a href="#"><img src="images/pinterest_icon.svg" alt="pinterest icon"></a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
