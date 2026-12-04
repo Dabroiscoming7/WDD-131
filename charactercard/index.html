@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Character Card | Snortleblat</title>
+    <meta name="description" content="Meet Snortleblat, a swamp beast diplomat with 100 health.">
+    <meta name="author" content="WDD 131 Student">
+
+    <meta property="og:title" content="Character Card: Snortleblat">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Meet Snortleblat, a level 5 swamp beast diplomat.">
+    <meta property="og:image" content="https://wddbyui.github.io/wdd131/images/snortleblat.png">
+    <meta property="og:url" content="https://dabroiscoming7.github.io/WDD-131/charactercard/">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Character Card: Snortleblat">
+    <meta name="twitter:description" content="Meet Snortleblat, a level 5 swamp beast diplomat.">
+    <meta name="twitter:image" content="https://wddbyui.github.io/wdd131/images/snortleblat.png">
+
+    <link rel="stylesheet" href="charactercard.css">
+    <script src="charactercard.js" defer></script>
+</head>
+<body>
+    <main>
+        <article class="character-card" aria-labelledby="character-name">
+            <img id="character-image" class="character-card__image" src="" alt="">
+
+            <div class="character-card__content">
+                <h1 id="character-name"></h1>
+
+                <dl class="character-card__stats">
+                    <div>
+                        <dt>Class:</dt>
+                        <dd id="character-class"></dd>
+                    </div>
+                    <div>
+                        <dt>Level:</dt>
+                        <dd id="character-level"></dd>
+                    </div>
+                    <div>
+                        <dt>Health:</dt>
+                        <dd id="character-health"></dd>
+                    </div>
+                </dl>
+
+                <div class="character-card__actions">
+                    <button id="attacked-button" type="button">Attacked</button>
+                    <button id="level-up-button" type="button">Level Up</button>
+                </div>
+            </div>
+        </article>
+    </main>
+</body>
+</html>
