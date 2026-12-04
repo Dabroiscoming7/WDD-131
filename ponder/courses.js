@@ -24,8 +24,8 @@ console.log(aCourse.name);
 document.querySelector('#courseName').textContent = aCourse.name;
 document.querySelector('#courseCode').textContent = aCourse.code;
             
-document.querySelector('img').setAttribute,('src', aCourse.logo);
-document.querySelector('img').setAttribute,('alt', aCourse.logo);
+document.querySelector('img').setAttribute('src', aCourse.logo);
+document.querySelector('img').setAttribute('alt', aCourse.logo);
 document.querySelector('img').style.width = '100px';
 
 console.log(aCourse.sections[1].roomNum);
