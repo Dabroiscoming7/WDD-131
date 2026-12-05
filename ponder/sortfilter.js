@@ -1,3 +1,12 @@
+function compareFn(a,b) {
+  if (a.productName < b.productName) {
+    return -1;
+  } else if (a.productName > b.productName) {
+    return 1;
+  }
+ return 0;
+}
+
 nums = [12, 10, 8, 3];
 
 console.log(nums.sort(compareFn));
@@ -25,15 +34,6 @@ function searchFruit(item) {
 }
 
 console.log(filterFruit);
-
-function compareFn(a,b) {
-  if (a.productName < b.productName) {
-    return -1;
-  } else if (a.productName > b.productName) {
-    return 1;
-  }
- return 0;
-}
 
 const products = [
   {
