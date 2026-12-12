@@ -6,7 +6,10 @@
     <meta name="description" content="Application plan for the Character Manager final project.">
     <meta name="author" content="Porter Wells">
     <title>Character Manager App Plan</title>
+    <link rel="icon" type="image/png" href="Images/logo.png">
+    <link rel="shortcut icon" type="image/png" href="Images/logo.png">
     <link rel="stylesheet" href="styles/site-plan.css">
+    <link rel="stylesheet" href="styles/character-manager.css">
 </head>
 <body>
     <header>
@@ -61,11 +64,121 @@
 
         <section id="wireframes">
             <h2>Wireframes</h2>
-            <img src="Images/app-plan/logo.png" alt="Logo">
+            <img src="Images/logo.png" alt="Logo" width="220" height="220">
             <img src="Images/app-plan/Screenshot 2026-12-04 195117.png" alt="Wireframe 1 - Character List Page">
             <img src="Images/app-plan/Screenshot 2026-12-04 195305.png" alt="Wireframe 2 - Create Character Form">
             <img src="Images/app-plan/Screenshot 2026-12-04 195359.png" alt="Wireframe 3 - Character Detail View">
         </section>
+
+        <hr>
+
+        <section id="character-manager">
+            <header class="character-manager-header">
+                <img src="Images/logo.png" alt="Character Manager logo" class="character-manager-logo">
+                <div>
+                    <p class="manager-eyebrow">The Adventurer's Ledger</p>
+                    <h2>Character Manager</h2>
+                </div>
+            </header>
+
+            <div class="manager-toolbar">
+                <label class="search-field" for="character-search">
+                    <span>Search characters</span>
+                    <input type="search" id="character-search" placeholder="Name or class">
+                </label>
+                <button type="button" id="randomize-button" class="secondary-button">Random Character</button>
+            </div>
+
+            <div class="manager-layout">
+                <form id="character-form" class="character-form">
+                    <h3>Create a Character</h3>
+
+                    <label for="character-name">Name</label>
+                    <input type="text" id="character-name" name="name" maxlength="40" required>
+
+                    <div class="form-row">
+                        <div>
+                            <label for="character-race">Race</label>
+                            <select id="character-race" name="race" required>
+                                <option value="Human">Human</option>
+                                <option value="Elf">Elf</option>
+                                <option value="Dwarf">Dwarf</option>
+                                <option value="Halfling">Halfling</option>
+                                <option value="Orc">Orc</option>
+                                <option value="Tiefling">Tiefling</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="character-class">Class</label>
+                            <select id="character-class" name="characterClass" required>
+                                <option value="Warrior">Warrior</option>
+                                <option value="Mage">Mage</option>
+                                <option value="Rogue">Rogue</option>
+                                <option value="Cleric">Cleric</option>
+                                <option value="Ranger">Ranger</option>
+                                <option value="Bard">Bard</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div>
+                            <label for="character-level">Level</label>
+                            <input type="number" id="character-level" name="level" min="1" max="20" value="1" required>
+                        </div>
+                        <div>
+                            <label for="character-health">Health</label>
+                            <input type="number" id="character-health" name="health" min="1" max="999" value="10" required>
+                        </div>
+                    </div>
+
+                    <fieldset>
+                        <legend>Ability Scores</legend>
+                        <div class="stats-grid">
+                            <label for="character-strength">STR
+                                <input type="number" id="character-strength" name="strength" min="1" max="30" value="10" required>
+                            </label>
+                            <label for="character-dexterity">DEX
+                                <input type="number" id="character-dexterity" name="dexterity" min="1" max="30" value="10" required>
+                            </label>
+                            <label for="character-intelligence">INT
+                                <input type="number" id="character-intelligence" name="intelligence" min="1" max="30" value="10" required>
+                            </label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button type="submit" id="save-character" class="primary-button">Create Character</button>
+                        <button type="button" id="cancel-edit" class="text-button" hidden>Cancel Edit</button>
+                    </div>
+                </form>
+
+                <aside class="preview-panel" aria-labelledby="preview-heading">
+                    <h3 id="preview-heading">Live Preview</h3>
+                    <article class="character-preview">
+                        <div class="preview-portrait" id="preview-initial">A</div>
+                        <p class="preview-race" id="preview-race">Human Warrior</p>
+                        <h4 id="preview-name">Adventurer</h4>
+                        <p class="preview-level" id="preview-level">Level 1</p>
+                        <dl class="preview-stats">
+                            <div><dt>Health</dt><dd id="preview-health">10</dd></div>
+                            <div><dt>STR</dt><dd id="preview-strength">10</dd></div>
+                            <div><dt>DEX</dt><dd id="preview-dexterity">10</dd></div>
+                            <div><dt>INT</dt><dd id="preview-intelligence">10</dd></div>
+                        </dl>
+                    </article>
+                </aside>
+            </div>
+
+            <section class="character-library" aria-labelledby="library-heading">
+                <div class="library-heading">
+                    <h3 id="library-heading">Character Library</h3>
+                    <p id="character-count">0 characters</p>
+                </div>
+                <div id="character-list" class="character-list"></div>
+            </section>
+        </section>
     </main>
+    <script src="character-manager.js"></script>
 </body>
 </html>
